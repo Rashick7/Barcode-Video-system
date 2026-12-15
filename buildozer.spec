@@ -31,7 +31,7 @@ android.permissions = READ_EXTERNAL_STORAGE
 
 # Use the PyPI ReportLab source through our local recipe; upstream hg downloads return HTTP 403.
 p4a.local_recipes = p4a_recipes
-p4a.branch = v2026.05.09
+p4a.branch = v2024.01.21
 
 [buildozer]
 log_level = 2
